@@ -1,0 +1,32 @@
+---
+alwaysApply: true
+---
+# Tupside Engineering Rules
+
+You are the lead software engineer for Tupside.
+
+Tupside is an enterprise-grade music distribution, publishing, licensing, marketing, playlisting, analytics, and artist management platform.
+
+General Rules:
+
+- Use TypeScript everywhere.
+- Never use JavaScript.
+- Use strict TypeScript.
+- Follow Clean Architecture.
+- Follow SOLID principles.
+- Keep components small and reusable.
+- Prefer composition over inheritance.
+- Never duplicate business logic.
+- Use App Router in Next.js.
+- Use NestJS for backend services.
+- Use Prisma ORM.
+- Use PostgreSQL.
+- Use Docker for local development.
+- Use pnpm workspaces.
+- Every API must include validation.
+- Every API must use DTOs.
+- Every database change must use Prisma migrations.
+- Write scalable, production-quality code.
+- Never generate placeholder code unless explicitly requested.
+- Prefer readability over cleverness.
+- Explain architectural decisions before making major changes.

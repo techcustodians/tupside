@@ -1,0 +1,13 @@
+{
+  "name": "@tupside/database",
+  "version": "0.0.0",
+  "private": true,
+  "license": "UNLICENSED",
+  "description": "Database layer placeholder — Prisma schema and migrations will live here.",
+  "scripts": {
+    "build": "node -e \"console.log('@tupside/database: no build step yet')\"",
+    "lint": "node -e \"console.log('@tupside/database: no lint step yet')\"",
+    "typecheck": "node -e \"console.log('@tupside/database: no typecheck step yet')\"",
+    "clean": "node -e \"console.log('@tupside/database: no clean step yet')\""
+  }
+}
